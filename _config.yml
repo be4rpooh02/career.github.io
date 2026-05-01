@@ -68,38 +68,38 @@ content:
         #  Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
         description: | # this will include new lines to allow paragraphs
           ## 데이터엔지니어링팀 (2024.01 ~ 현재)
-          **시니어 개발자 (데이터 엔지니어)** <br>
-          게임 서비스에 적재 된 DB 데이터를 수집하고 변환하는 ETL 플랫폼의 서비스 개발, 운영, 유지보수
-          * 게임 DB의 데이터를 수집하고 변환하는 ETL 프로세스의 관리 및 운영
-          * Spring Boot, Vue.js 3, Zeppelin, Spark 기반의 데이터 변환 서비스 개발
-
+          **데이터 엔지니어 / 소프트웨어 개발** <br>
+          게임 데이터 분석과 활용을 위한 ETL 파이프라인 및 관리 플랫폼 개발·운영
+          * Spring Boot, Vue.js, Zeppelin, Spark 기반 데이터 변환 서비스 개발
+          * 망 분리 환경에서 데이터 조회 불편 해소를 위한 조회 구조 개선
+          * RDB 기반의 게임 DB 스냅샷을 Hadoop 으로 수집하는 ETL 파이프라인 운영
       - layout: left
         title: 안랩 (AhnLab)
         link: https://www.ahnlab.com
         link_text: www.ahnlab.com
-        sub_title: 데이터 엔지니어<br>시니어 분석가
+        sub_title: 데이터 엔지니어<br>침해사고 분석가
         caption: Nov 2010 - Jan 2024
         #quote: >
         #  Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
         description: | # this will include new lines to allow paragraphs
           ## 대응팀 (2021.02 ~ 2024.01)
-          **프로젝트 리더 (데이터 엔지니어)** <br>
-          대응팀 전용의 업무 자동화와 데이터 프로젝트 기획, 관리, 개발, 운영 업무 주도 <br>
-          * 하둡 플랫폼과 ETL 파이프라인 구축으로 데이터 처리 시간 **90% 단축**
+          **데이터 엔지니어 / 침해사고 분석가** <br>
+          대응팀 데이터 수집·분석 환경 개선을 위한 자동화 및 플랫폼 구축 주도 <br>
+          * Hadoop 플랫폼과 ETL 파이프라인 구축으로 데이터 처리 시간 **90% 단축**
           * 공개 된 침해사고 정보 수집 자동화 (vx-underground, RansomDB)
           * 대응팀 업무 자동화 개발을 위한 개발 환경 구축, 표준 개발 환경 정리
           <br> <br>
 
           ## 인공지능팀 (2018.02 ~ 2020.01)
-          **시니어 개발자 (데이터 엔지니어)** <br>
-          Spark, Hadoop, AirFlow 기반의 ETL 파이프라인 개발 <br>
+          **데이터 엔지니어 / 소프트웨어 개발** <br>
+          Hadoop, Spark, Airflow 기반의 ETL 파이프라인의 Spark 애플리케이션 개발 전담 <br>
           * **월별 150억건**의 행위 데이터 처리의 최적화, 튜닝으로 처리 시간 **70% 단축**
           * 분석 이벤트 데이터를 통합하여 **70억개 파일**의 레이블 갱신의 성능 **50% 향상**
-          * 생성한 데이터는 AI 모델 학습에 사용되어 V3, MDS, EDR 제품에 탑재
+          * 생성한 데이터는 AI 모델 학습에 사용되어 V3, MDS, EDR 제품에 탑재에 기여
           <br> <br>
 
           ## ASEC대응팀 (2010.11 ~ 2018.01)
-          **시니어 분석가, 에반젤리스트 (침해사고 분석/대응)** <br>
+          **침해사고 분석가 / 에반젤리스트 (침해사고 분석/대응)** <br>
           침해사고 분석, 주요 보안 이슈 대응, 사고 예방 활동 <br>
           * **프리미엄 대표 사원 선정**  ([매일경제](https://www.mk.co.kr/premium/print/8724/) - 2014.12)
           * 침해 사고 예방을 위한 보고서 작성 (**30여회**), 동향 발표 (**40여회**)
@@ -263,7 +263,7 @@ content:
           - **70억개 파일**을 분석한 Kafka 이벤트로 최신 레이블을 갱신하는 작업의 **성능 50% 향상**
           - **사내 최초**로 MSA 기능별로 분산 된 데이터 통합
           - 생성한 데이터는 모델 학습과 **V3, MDS, EDR 제품에 탑재**
-          - AWS EMR과 S3를 활용한 클라우드 기반 데이터 처리 자동화 경험 
+          - AWS EMR과 S3를 활용한 클라우드 기반 데이터 처리 자동화 경험
 
           활용 기술
           <mark>Spark</mark>, <mark>Hadoop</mark>, <mark>AirFlow</mark>, <mark>Livy</mark>, <mark>Ambari</mark>, <mark>AWS EMR</mark>, <mark>Zeppelin</mark>, <mark>Jupyter</mark>, <mark>AWS S3</mark>, <mark>MinIO</mark>, <mark>IntelliJ</mark>, <mark>VSCode</mark>, <mark>Bitbucket</mark>, <mark>Bamboo</mark>, <mark>Artifactory</mark>, <mark>Scala</mark>, <mark>sbt</mark>, <mark>Python</mark>, <mark>Docker</mark>, <mark>Linux</mark>, <mark>Agile</mark>, <mark>SW Engineering</mark>, <mark>Test-driven (Unit Test)</mark>, <mark>Architecture</mark>, <mark>Data Modeling</mark>, <mark>Jira</mark>, <mark>Confluence</mark>
@@ -373,7 +373,13 @@ content:
             - 2024.03.07 - 2024.03.11 : 모든 개발자를 위한 HTTP 웹 기본 지식 - Inflearn
             - 2024.03.12 - 2024.04.20 : 스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술 - Inflearn
             - 2024.04.20 - 2024.05.03 : 스프링 MVC 2편 - 백엔드 웹 개발 활용 기술 - Inflearn
-            - 2025.01.02 - 현재 : 스프링 DB 1편 - 데이터 접근 핵심 원리 - Inflearn
+            - 2025.01.02 - 2025.03.07 : 스프링 DB 1편 - 데이터 접근 핵심 원리 - Inflearn
+            - 2025.03.08 - 2026.03.03 : 스프링 DB 2편 - 데이터 접근 활용 기술 - Inflearn
+            - 2025.03.04 - 2026.03.11 : 스프링 핵심 원리 (고급편) - Inflearn
+            - 2026.03.12 - 2026.03.25 : 스프링 부트 (핵심 원리와 활용) - Inflearn
+            - 2026.03.26 - 2026.03.31 : 김영한의 실전 데이터베이스 입문 - Inflearn
+            - 2026.04.04 - 2026.04.27 : 김영한의 실전 데이터베이스 (기본편) - Inflearn
+            - 2026.04.28 - 수강중 : 김영한의 실전 데이터베이스 (설계 1편) - Inflearn
 
       - layout: left
         title: 침해사고 분석/대응
