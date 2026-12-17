@@ -272,11 +272,11 @@ content:
     layout: list
     content:
       - layout: top-middle
-        title: Ocean 2.0 — Personal DevOps Infrastructure
+        title: Ocean 2.0 — AI-Assisted Development Infrastructure
         quote: >
           <span style="font-size:125%">2026.12</span>
         description: |
-          기존 대응팀 연구개발 환경 Ocean 1.0~1.1의 경험을 바탕으로 GitLab·Jenkins·Nexus 기반 개인 개발 인프라 재구축
+          기존 Ocean 1.0~1.1 구축 경험을 바탕으로 AI와 함께 개발한 코드와 산출물을 저장·빌드·배포하기 위한 개인 개발 인프라 재구축
           - 저장소 이력 선별 이전, 실제 프로젝트의 CI와 Python 패키지 게시 검증
           - 암호화한 GitLab 백업의 격리 복원 검증
 
